@@ -1,6 +1,6 @@
 {
 	"name": "@mad-c/pwa-icon-generator",
-	"version": "0.0.0",
+	"version": "1.0.0",
 	"description": "Build PWA icons based on a config file.",
 	"main": "./dist/index.js",
 	"scripts": {
@@ -17,7 +17,10 @@
 		"publish": "pnpm publish",
 		"install-browser": "npx puppeteer browsers install chrome"
 	},
-	"keywords": ["pwa", "icons"],
+	"keywords": [
+		"pwa",
+		"icons"
+	],
 	"author": "madcampos",
 	"license": "LGPL-3",
 	"devEngines": {
