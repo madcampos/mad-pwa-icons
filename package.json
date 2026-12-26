@@ -1,6 +1,6 @@
 {
 	"name": "@mad-c/pwa-icon-generator",
-	"version": "1.0.0",
+	"version": "0.0.0",
 	"description": "Build PWA icons based on a config file.",
 	"main": "./dist/index.js",
 	"scripts": {
