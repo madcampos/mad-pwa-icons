@@ -14,7 +14,7 @@
 		"build": "tsc --project tsconfig.build.json",
 		"postbuild": "node scripts/build.ts",
 		"prepublish": "pnpm run build",
-		"publish": "pnpm publish",
+		"publish": "pnpm publish --no-git-checks --access public",
 		"install-browser": "npx puppeteer browsers install chrome"
 	},
 	"keywords": [
